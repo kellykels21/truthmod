@@ -1,0 +1,19 @@
+{
+  "name": "truthmod",
+  "version": "1.0.0",
+  "description": "An AI moderator live streaming service",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kellykels21/truthmod.git"
+  },
+  "author": "Markel Spellman",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kellykels21/truthmod/issues"
+  },
+  "homepage": "https://github.com/kellykels21/truthmod#readme"
+}
